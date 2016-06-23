@@ -10,7 +10,7 @@
 | AudioBufferSourceNode           | :o:                      | :o:                      | :o:                      |
 | MediaElementAudioSourceNode     | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: |
 | AudioWorker                     | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: |
-| ScriptProcessorNode             | :o:                      | :o:                      | :heavy_multiplication_x: |
+| ScriptProcessorNode             | :o:                      | :o:                      | :o:                      |
 | PannerNode                      | :heavy_multiplication_x: | :o:                      | :o:                      |
 | AudioListener                   | :heavy_multiplication_x: | :o:                      | :o:                      |
 | SpatialPanner                   | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: |
