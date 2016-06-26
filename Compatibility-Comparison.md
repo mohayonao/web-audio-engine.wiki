@@ -17,7 +17,7 @@
 | SpatialListener                 | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: |
 | StereoPannerNode                | :o:                      | :heavy_multiplication_x: | :heavy_multiplication_x: |
 | ConvolverNode                   | :heavy_multiplication_x: | :heavy_multiplication_x: | :o:                      |
-| AnalyserNode                    | :heavy_multiplication_x: | :heavy_multiplication_x: | :o:                      |
+| AnalyserNode                    | :o:                      | :heavy_multiplication_x: | :o:                      |
 | ChannelSplitterNode             | :o:                      | :heavy_multiplication_x: | :o:                      |
 | ChannelMergerNode               | :o:                      | :heavy_multiplication_x: | :o:                      |
 | DynamicsCompressorNode          | :heavy_multiplication_x: | :heavy_multiplication_x: | :o:                      |
