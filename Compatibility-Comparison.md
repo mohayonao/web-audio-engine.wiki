@@ -8,13 +8,12 @@
 | DelayNode                       | :o:                      | :heavy_multiplication_x: | :o:                      |
 | AudioBuffer                     | :o:                      | :o:                      | :o:                      |
 | AudioBufferSourceNode           | :o:                      | :o:                      | :o:                      |
+| ConstantSourceNode              | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: |
 | MediaElementAudioSourceNode     | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: |
-| AudioWorker                     | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: |
+| AudioWorklet                    | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: |
 | ScriptProcessorNode             | :o:                      | :o:                      | :o:                      |
 | PannerNode                      | :heavy_multiplication_x: | :o:                      | :o:                      |
 | AudioListener                   | :heavy_multiplication_x: | :o:                      | :o:                      |
-| SpatialPanner                   | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: |
-| SpatialListener                 | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: |
 | StereoPannerNode                | :o:                      | :heavy_multiplication_x: | :heavy_multiplication_x: |
 | ConvolverNode                   | :heavy_multiplication_x: | :heavy_multiplication_x: | :o:                      |
 | AnalyserNode                    | :o:                      | :heavy_multiplication_x: | :o:                      |
