@@ -8,7 +8,7 @@
 | DelayNode                       | :o:                      | :heavy_multiplication_x: | :o:                      |
 | AudioBuffer                     | :o:                      | :o:                      | :o:                      |
 | AudioBufferSourceNode           | :o:                      | :o:                      | :o:                      |
-| ConstantSourceNode              | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: |
+| ConstantSourceNode              | :o:                      | :heavy_multiplication_x: | :heavy_multiplication_x: |
 | MediaElementAudioSourceNode     | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: |
 | AudioWorklet                    | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: |
 | ScriptProcessorNode             | :o:                      | :o:                      | :o:                      |
